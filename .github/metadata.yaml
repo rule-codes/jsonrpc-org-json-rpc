@@ -1,0 +1,11 @@
+# .github/metadata.yaml
+description: "JSON-RPC 2.0 specification types for Swift."
+topics:
+  - standards
+  - json-rpc
+  - rpc
+  - json
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
