@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "json-rpc-standard",
+    name: "jsonrpc-org-json-rpc",
     platforms: [
         .macOS(.v27),
         .iOS(.v27),
