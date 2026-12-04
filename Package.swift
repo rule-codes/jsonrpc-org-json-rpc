@@ -12,8 +12,8 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "JSON RPC Standard",
-            targets: ["JSON RPC Standard"]
+            name: "JSONRPC JSON RPC",
+            targets: ["JSONRPC JSON RPC"]
         )
     ],
     dependencies: [
@@ -21,15 +21,15 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "JSON RPC Standard",
+            name: "JSONRPC JSON RPC",
             dependencies: [
                 .product(name: "RFC 8259", package: "ietf-rfc-8259")
             ]
         ),
         .testTarget(
-            name: "JSON RPC Standard Tests",
+            name: "JSONRPC JSON RPC Tests",
             dependencies: [
-                .target(name: "JSON RPC Standard"),
+                .target(name: "JSONRPC JSON RPC"),
                 .product(name: "RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),

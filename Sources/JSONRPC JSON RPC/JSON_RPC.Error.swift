@@ -17,7 +17,7 @@ extension JSON_RPC {
 extension JSON_RPC.Error {
     public var value: IETF.RFC.`8259`.Value {
         var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("code", .number(IETF.RFC.`8259`.Number(code.rawValue))), ("message", .string(message)),
+            ("code", code.value), ("message", .string(message)),
         ]
         if let data { members.append(("data", data)) }
         return .object(IETF.RFC.`8259`.Object(members))

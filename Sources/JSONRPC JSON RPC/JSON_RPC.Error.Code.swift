@@ -1,3 +1,5 @@
+internal import RFC_8259
+
 extension JSON_RPC.Error {
     public struct Code: RawRepresentable, Sendable, Hashable {
         public var rawValue: Int
@@ -16,4 +18,11 @@ extension JSON_RPC.Error.Code {
     public static let internalError = Self(rawValue: -32603)
 
     public var isServerError: Bool { (-32099)...(-32000) ~= rawValue }
+}
+
+extension JSON_RPC.Error.Code {
+    /// The code as the JSON number of an error object's `code` member.
+    internal var value: IETF.RFC.`8259`.Value {
+        .number(IETF.RFC.`8259`.Number(self.rawValue))
+    }
 }
