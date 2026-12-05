@@ -1,4 +1,4 @@
-internal import RFC_8259
+internal import IETF_RFC_8259
 
 extension JSON_RPC.Error {
     public struct Code: RawRepresentable, Sendable, Hashable {

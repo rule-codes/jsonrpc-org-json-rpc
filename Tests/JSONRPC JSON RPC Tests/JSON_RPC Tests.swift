@@ -1,5 +1,5 @@
 import JSONRPC_JSON_RPC
-import RFC_8259
+import IETF_RFC_8259
 import Testing
 
 @Suite

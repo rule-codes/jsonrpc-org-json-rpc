@@ -1,4 +1,4 @@
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension JSON_RPC {
     /// The `params` of a request: an array of values by position, or an object of values by name.

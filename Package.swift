@@ -23,14 +23,14 @@ let package = Package(
         .target(
             name: "JSONRPC JSON RPC",
             dependencies: [
-                .product(name: "RFC 8259", package: "ietf-rfc-8259")
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259")
             ]
         ),
         .testTarget(
             name: "JSONRPC JSON RPC Tests",
             dependencies: [
                 .target(name: "JSONRPC JSON RPC"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
     ],
