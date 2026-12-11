@@ -21,7 +21,6 @@ extension JSON_RPC.Error.Code {
 }
 
 extension JSON_RPC.Error.Code {
-    /// The code as the JSON number of an error object's `code` member.
     internal var value: IETF.RFC.`8259`.Value {
         .number(IETF.RFC.`8259`.Number(self.rawValue))
     }
