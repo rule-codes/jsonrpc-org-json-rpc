@@ -40,9 +40,10 @@ extension JSON_RPC.Request {
     public var isNotification: Bool { id == nil }
 
     public var value: IETF.RFC.`8259`.Value {
-        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("jsonrpc", .string(JSON_RPC.version)), ("method", .string(method)),
-        ]
+        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = []
+        members.reserveCapacity(4)
+        members.append(("jsonrpc", .string(JSON_RPC.version)))
+        members.append(("method", .string(method)))
         if let params { members.append(("params", params.value)) }
         if let id { members.append(("id", id.value)) }
         return .object(IETF.RFC.`8259`.Object(members))
